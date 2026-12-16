@@ -3,12 +3,12 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Poppins', sans-serif;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
 body {
-    background-color: #f4f4f9;
-    color: #333333; /* Mengubah warna teks utama ke warna yang lebih nyaman dibaca */
+    background-color: #e3e8e1;
+    color: #333333;
     line-height: 1.6;
 }
 
@@ -24,7 +24,7 @@ body {
     justify-content: space-between;
     align-items: center;
     padding: 20px 0;
-    border-bottom: 1px solid #ddd;
+    border-bottom: 1px solid #d1d5db;
     margin-bottom: 40px;
 }
 
@@ -32,7 +32,7 @@ body {
     font-size: 24px;
     font-weight: 800;
     letter-spacing: 1px;
-    color: #1f81eb;
+    color: #000000;
 }
 
 .nav-links {
@@ -50,22 +50,40 @@ body {
 
 .nav-links a:hover,
 .nav-links a.active {
-    color: #1f81eb;
+    color: #000000;
     font-weight: 600;
 }
 
 /* HERO SECTION */
 .hero {
     display: flex;
-    justify-content: center; /* Mengatur agar konten berada di tengah */
+    justify-content: center;
     align-items: center;
-    text-align: center;      /* Membuat teks rata tengah */
-    padding: 50px;
-    background-image: url('biji_kopi.webp'); /* Background utama */
+    text-align: center;
+    padding: 80px 40px;
+    border-radius: 14px;
+    margin-bottom: 50px;
+    color: #ffffff;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url('REMPAH_KOPI.jpeg');
     background-size: cover;
-    background-position: center; 
-    background-repeat: no-repeat; /* Tambahkan ini agar gambar tidak berulang/dobel */
-} 
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-content,
+.hero-content p,
+.hero-content h1,
+.subtitle,
+.main-title,
+.description {
+    color: #ffffff;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    font-weight: 800;
+    margin: 10px 0;
+}
 
 .subtitle {
     font-size: 14px;
@@ -89,16 +107,18 @@ body {
 .btn-primary {
     display: inline-block;
     background-color: #ffffff;
-    color: #1f81eb;
-    padding: 12px 25px;
+    color: #000000;
+    padding: 12px 26px;
     border-radius: 30px;
     text-decoration: none;
     font-weight: 600;
-    transition: background 0.3s ease, transform 0.2s ease;
+    margin-top: 20px;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
 }
 
 .btn-primary:hover {
-    background-color: #f1f5f9;
+    background-color: #000000;
+    color: #ffffff;
     transform: translateY(-2px);
 }
 
@@ -111,19 +131,19 @@ body {
 .section-title h2 {
     font-size: 28px;
     font-weight: 700;
-    color: #1f81eb;
+    color: #000000;
     margin-bottom: 8px;
 }
 
 .section-title p {
-    color: #6b7280;
+    color: #484848;
     font-size: 14px;
 }
 
-.services-section, 
+.services-section,
 .menu-section,
 .order-section {
-    margin-bottom: 50px;
+    margin-bottom: 60px;
 }
 
 .services-grid {
@@ -133,131 +153,245 @@ body {
 }
 
 .card {
-    background: #ffffff; /* Latar belakang disesuaikan agar bersih dan mudah dibaca */
+    background: #f7fafa;
     padding: 25px;
-    border-radius: 10px;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
     text-align: center;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card .menu-img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 14px;
 }
 
 .card h3 {
     font-size: 18px;
     font-weight: 600;
-    margin-bottom: 10px;
-    color: #1f81eb;
+    margin-bottom: 8px;
+    color: #000000;
 }
 
 .card p {
     font-size: 14px;
     color: #4b5563;
-    margin-bottom: 15px;
+    margin-bottom: 12px;
 }
 
 .card .price {
     font-size: 16px;
     font-weight: 700;
-    color: #1f81eb;
-    margin-bottom: 15px;
-}
-
-/* Mengatur tampilan foto di dalam kartu menu */
-.card .menu-img {
-    width: 100%;
-    height: 150px;
-    object-fit: cover;
-    border-radius: 8px;
-    margin-bottom: 12px;
+    color: #000000;
+    margin-bottom: 0;
 }
 
 .btn-order {
-    background-color: #1f81eb;
-    color: #fff;
+    background-color: #000000;
+    color: #ffffff;
     border: none;
     padding: 8px 20px;
-    border-radius: 5px;
+    border-radius: 6px;
     font-weight: 600;
     cursor: pointer;
-    transition: background 0.3s ease;
+    transition: background-color 0.3s ease;
 }
 
 .btn-order:hover {
-    background-color: #1862b5;
+    background-color: #374151;
+}
+
+/* KATEGORI MENU TERPISAH (MINUMAN & MAKANAN) */
+.menu-category {
+    margin-bottom: 48px;
+}
+
+.category-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1f2933;
+    padding-bottom: 12px;
+    margin-bottom: 24px;
+    border-bottom: 1px solid #cbd5c0;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.menu-card {
+    background-color: #ffffff;
+    border: 1px solid #d5ddd0;
+    border-radius: 14px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-tag {
+    align-self: flex-start;
+    background-color: #f3efe6;
+    color: #8c6239;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 999px;
+    margin-bottom: 14px;
+}
+
+.menu-card h4 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 8px;
+}
+
+.menu-card p {
+    font-size: 13.5px;
+    color: #6b7280;
+    line-height: 1.5;
+    margin-bottom: 24px;
+    flex-grow: 1;
+}
+
+.menu-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu-price {
+    font-size: 15px;
+    font-weight: 700;
+    color: #111827;
+}
+
+.btn-pilih {
+    background-color: #1f3524;
+    color: #ffffff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn-pilih:hover {
+    background-color: #2f4f36;
+}
+
+@media (max-width: 900px) {
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* KOTAK NOTIFIKASI PESANAN */
+.alert-box {
+    max-width: 450px;
+    margin: 0 auto 20px auto;
+    padding: 16px 20px;
+    border-radius: 10px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.alert-success {
+    background-color: #ecfdf5;
+    border: 1px solid #10b981;
+    color: #065f46;
+}
+
+.alert-error {
+    background-color: #fef2f2;
+    border: 1px solid #ef4444;
+    color: #991b1b;
 }
 
 /* FORM PEMESANAN */
 .order-form {
     max-width: 450px;
     margin: 0 auto;
-    background: #fff;
+    background: #ffffff;
     padding: 30px;
     border-radius: 12px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
 }
 
 .form-group {
     display: flex;
     flex-direction: column;
-    margin-bottom: 20px;
+    margin-bottom: 18px;
 }
 
 .form-group label {
     font-size: 14px;
     font-weight: 600;
-    color: #1f81eb;
+    color: #000000;
     margin-bottom: 8px;
 }
 
-.form-group input, 
-.form-group select {
+.form-group input,
+.form-group select,
+.form-group textarea {
     width: 100%;
-    padding: 12px 15px;
+    padding: 12px 14px;
     font-size: 14px;
     border: 1px solid #d1d5db;
     border-radius: 8px;
     outline: none;
-    font-family: 'Poppins', sans-serif;
+    transition: border-color 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #000000;
 }
 
 .btn-submit {
     width: 100%;
-    background-color: #1f81eb;
-    color: #fff;
+    background-color: #000000;
+    color: #ffffff;
     border: none;
-    padding: 12px 20px;
+    padding: 13px 20px;
     border-radius: 8px;
     font-weight: 600;
     font-size: 15px;
     cursor: pointer;
-    margin-top: 10px;
-    transition: background 0.3s ease;
+    margin-top: 8px;
+    transition: background-color 0.3s ease;
 }
 
 .btn-submit:hover {
-    background-color: #1862b5;
+    background-color: #262626;
 }
-
-/* STYLING KOTAK NOTIFIKASI SUKSES */
-
 
 /* FOOTER */
+footer,
 .footer {
     text-align: center;
-    padding: 30px 0;
-    margin-top: 50px;
-    border-top: 1px solid #ddd;
-    color: #555555;
+    padding: 25px 0;
+    margin-top: 40px;
+    border-top: 1px solid #d1d5db;
+    color: #333333;
     font-size: 14px;
 }
-
-/* Footer Sederhana */
-footer {
-    margin-top: 20px;
-    text-align: center;
-    color: rgb(138, 90, 0);
-    font-size: 14px;
